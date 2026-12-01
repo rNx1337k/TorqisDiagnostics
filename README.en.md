@@ -43,6 +43,8 @@ Once installed, Torqis **keeps itself up to date**: only versions signed by the 
 - **Auto-Scan** — reads every module and shows the faults of each one, with the most severe highlighted
 - **Diagnostic assistant** — severity, likely causes and what to check for each fault
 - **Live data** on gauges and charts
+- **OBD-II / EOBD for any make** — engine faults, readiness and live values with an ELM327 adapter (USB or
+  Bluetooth)
 - **Workshop functions** — basic settings, adaptation, coding, login, output tests and service reminder reset, with
   every saved value read back and the original kept so it can be restored
 - **Customer reports** with the workshop logo, as PDF or printed
@@ -53,6 +55,7 @@ Once installed, Torqis **keeps itself up to date**: only versions signed by the 
 |---|---|
 | <img src="imagens/01_home_en.png" alt="Home"> | <img src="imagens/02_autoscan_en.png" alt="Auto-Scan"> |
 | <img src="imagens/03_faults_en.png" alt="Faults"> | <img src="imagens/04_live_data_en.png" alt="Live data"> |
+| <img src="imagens/05_obd_en.png" alt="OBD-II"> | |
 
 ## What you need
 
@@ -64,6 +67,7 @@ Once installed, Torqis **keeps itself up to date**: only versions signed by the 
 | **KKL 409.1 cable with an FTDI chip** (USB) | VW, Audi, Seat and Škoda up to about 2005 (K-line) |
 | **OBDLink EX** (USB) | VW Group with CAN, from about 2005 |
 | **J2534 interface** (e.g. Scanmatik 2 PRO) | VW Group, K-line (KWP2000) and CAN |
+| **ELM327 adapter** (USB or Bluetooth) | OBD-II only: engine faults and values for any make (petrol from 2001, diesel from 2004) |
 
 Closed cables of other programs (for example VCDS HEX, Autocom, Delphi) do not work: Torqis recognises them and
 explains why.

@@ -45,6 +45,8 @@ Depois de instalado, o Torqis **actualiza-se sozinho**: só são instaladas vers
 - **Auto-Scan** — lê todos os controladores e mostra as avarias de cada um, com a mais grave em destaque
 - **Assistente de diagnóstico** — gravidade, causas prováveis e o que verificar em cada avaria
 - **Valores em tempo real** em mostradores e gráficos
+- **OBD-II / EOBD de qualquer marca** — avarias, prontidão e valores do motor com um adaptador ELM327 (USB ou
+  Bluetooth)
 - **Funções de oficina** — ajustes básicos, adaptação, codificação, login, teste de saídas e reposição do indicador
   de revisão, com cada valor gravado lido de volta e o original guardado para repor
 - **Relatórios para o cliente** com o logótipo da oficina, em PDF ou impressos
@@ -55,6 +57,7 @@ Depois de instalado, o Torqis **actualiza-se sozinho**: só são instaladas vers
 |---|---|
 | <img src="imagens/01_home.png" alt="Início"> | <img src="imagens/02_autoscan.png" alt="Auto-Scan"> |
 | <img src="imagens/03_faults.png" alt="Avarias"> | <img src="imagens/04_live_data.png" alt="Valores em tempo real"> |
+| <img src="imagens/05_obd.png" alt="OBD-II"> | |
 
 ## O que precisa
 
@@ -66,6 +69,7 @@ Depois de instalado, o Torqis **actualiza-se sozinho**: só são instaladas vers
 | **Cabo KKL 409.1 com chip FTDI** (USB) | VW, Audi, Seat e Škoda até cerca de 2005 (linha K) |
 | **OBDLink EX** (USB) | Grupo VAG com CAN, de cerca de 2005 em diante |
 | **Interface J2534** (ex.: Scanmatik 2 PRO) | Grupo VAG, linha K (KWP2000) e CAN |
+| **Adaptador ELM327** (USB ou Bluetooth) | Só OBD-II: avarias e valores do motor de qualquer marca (gasolina desde 2001, diesel desde 2004) |
 
 Os cabos fechados de outros programas (por exemplo os HEX do VCDS, Autocom, Delphi) não funcionam: o Torqis
 reconhece-os e explica porquê.
