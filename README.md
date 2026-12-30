@@ -73,6 +73,15 @@ identificados como tal.
 | <img src="imagens/01_home.png" alt="Início"> | <img src="imagens/03_faults.png" alt="Avarias e assistente de diagnóstico"> |
 | <img src="imagens/04_live_data.png" alt="Valores em tempo real"> | <img src="imagens/05_obd.png" alt="OBD-II de qualquer marca"> |
 
+## Que carros
+
+| Carro | O que o Torqis faz |
+|---|---|
+| **VW, Audi, Seat e Škoda até cerca de 2005** — ex.: Golf IV, Passat B5, Audi A3 8L, Leon 1M, Octavia I | Diagnóstico completo, com codificação e adaptação |
+| **VW, Audi, Seat e Škoda de cerca de 2004 a 2012** — ex.: Golf V e VI, Audi A3 8P, Passat B6, Octavia II | Avarias e valores de todos os controladores; codificação e adaptação nos que o Torqis reconhece |
+| **VW, Audi, Seat e Škoda de cerca de 2013 em diante** | Só motor e caixa, por OBD-II. Os outros controladores ainda não são suportados |
+| **Qualquer marca** (gasolina desde 2001, diesel desde 2004) | Avarias, prontidão para a inspecção e valores do motor, por OBD-II |
+
 ## O que precisa
 
 - Um PC com **Windows 10 ou Windows 11 (64 bits)**
@@ -81,9 +90,9 @@ identificados como tal.
 | Cabo | Para |
 |---|---|
 | **Cabo KKL 409.1 com chip FTDI** (USB) | VW, Audi, Seat e Škoda até cerca de 2005 (linha K) |
-| **OBDLink EX** (USB) | Grupo VAG com CAN, de cerca de 2005 em diante |
-| **Interface J2534** (ex.: Scanmatik 2 PRO) | Grupo VAG, linha K (KWP2000) e CAN |
-| **Adaptador ELM327** (USB ou Bluetooth) | Só OBD-II: avarias e valores do motor de qualquer marca (gasolina desde 2001, diesel desde 2004) |
+| **OBDLink EX** (USB) | Grupo VAG com CAN, de cerca de 2004 a 2012, e OBD-II de qualquer marca |
+| **Interface J2534** (ex.: Scanmatik 2 PRO) | Grupo VAG até cerca de 2012 (KWP2000 e CAN) e OBD-II. Os controladores mais antigos (KW1281) precisam do cabo KKL |
+| **Adaptador ELM327** (USB ou Bluetooth) | Só OBD-II: avarias e valores do motor de qualquer marca |
 
 Os cabos fechados de outros programas (por exemplo os HEX do VCDS, Autocom, Delphi) não funcionam: o Torqis
 reconhece-os e explica porquê. Não sabe que cabo serve para o seu carro? Envie a marca, o modelo e o ano pelo
@@ -138,8 +147,9 @@ carro** o Torqis mostra passo a passo até onde a ligação chega.
 
 ## Estado
 
-O Torqis está em **beta**. Todas as funções podem ser experimentadas com o simulador incluído e a validação em
-carros reais está em curso. Os resultados simulados aparecem sempre identificados como tal.
+O Torqis está em **beta**. Todas as funções estão testadas com o simulador incluído, e a leitura de avarias foi
+conferida com dados reais de um Audi A3 8L. **Falta ainda a confirmação em carros reais**: antes de comprar um cabo ou
+uma licença, fale connosco. Os resultados simulados aparecem sempre identificados como tal.
 
 ## Contacto
 

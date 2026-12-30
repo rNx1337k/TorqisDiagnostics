@@ -70,6 +70,15 @@ No car nearby? **Home → Try without a car** opens the simulator, with made-up 
 | <img src="imagens/01_home_en.png" alt="Home"> | <img src="imagens/03_faults_en.png" alt="Faults and diagnostic assistant"> |
 | <img src="imagens/04_live_data_en.png" alt="Live data"> | <img src="imagens/05_obd_en.png" alt="OBD-II for any make"> |
 
+## Which cars
+
+| Car | What Torqis does |
+|---|---|
+| **VW, Audi, Seat and Škoda up to about 2005** — e.g. Golf IV, Passat B5, Audi A3 8L, Leon 1M, Octavia I | Full diagnostics, with coding and adaptation |
+| **VW, Audi, Seat and Škoda from about 2004 to 2012** — e.g. Golf V and VI, Audi A3 8P, Passat B6, Octavia II | Faults and values of every module; coding and adaptation on the ones Torqis recognises |
+| **VW, Audi, Seat and Škoda from about 2013** | Engine and gearbox only, over OBD-II. The other modules are not supported yet |
+| **Any make** (petrol from 2001, diesel from 2004) | Faults, inspection readiness and engine values, over OBD-II |
+
 ## What you need
 
 - A PC with **Windows 10 or Windows 11 (64-bit)**
@@ -78,9 +87,9 @@ No car nearby? **Home → Try without a car** opens the simulator, with made-up 
 | Cable | For |
 |---|---|
 | **KKL 409.1 cable with an FTDI chip** (USB) | VW, Audi, Seat and Škoda up to about 2005 (K-line) |
-| **OBDLink EX** (USB) | VW Group with CAN, from about 2005 |
-| **J2534 interface** (e.g. Scanmatik 2 PRO) | VW Group, K-line (KWP2000) and CAN |
-| **ELM327 adapter** (USB or Bluetooth) | OBD-II only: engine faults and values for any make (petrol from 2001, diesel from 2004) |
+| **OBDLink EX** (USB) | VW Group with CAN, from about 2004 to 2012, and OBD-II for any make |
+| **J2534 interface** (e.g. Scanmatik 2 PRO) | VW Group up to about 2012 (KWP2000 and CAN) and OBD-II. The oldest modules (KW1281) need the KKL cable |
+| **ELM327 adapter** (USB or Bluetooth) | OBD-II only: engine faults and values for any make |
 
 Closed cables of other programs (for example VCDS HEX, Autocom, Delphi) do not work: Torqis recognises them and
 explains why. Not sure which cable fits your car? Send the make, model and year on
@@ -135,8 +144,9 @@ step by step how far the connection gets.
 
 ## Status
 
-Torqis is in **beta**. Every function can be tried with the built-in simulator, and validation on real cars is in
-progress. Simulated results are always labelled as such.
+Torqis is in **beta**. Every function is tested with the built-in simulator, and fault reading was checked against real
+data from an Audi A3 8L. **It has not been confirmed on real cars yet**: talk to us before buying a cable or a licence.
+Simulated results are always labelled as such.
 
 ## Contact
 
